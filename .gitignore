@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Build and test artifacts
+TestResults/
+*.trx
+
+# Local environment and secrets
+.env
+*.local.json
